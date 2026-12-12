@@ -1,11 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
 <body>
-    
+    <script>
+
+        const items = []
+        let opcao = 0
+
+        do {
+
+            opcao = Number(
+                prompt(
+                    "=== SISTEMA DE LOJA ===\n" +
+                    "1 - Cadastrar items\n" +
+                    "2 - Listar items\n" +
+                    "3 - Atualizar items\n" +
+                    "4 - Remover items\n" +
+                    "5 - Pesquisar item por nomes\n" +
+                    "6 - Listar item disponivel\n" +
+                    "0 - Sair\n\n" +
+                    "Escolha uma opção:"
+                )
+            )
+            switch (opcao) {
+                case 1:
+                    const item = prompt("digite o nome do item que deseja inserir.")
+                    const quantidade = prompt("digite a quantidade")
+                    const comprado = prompt("Foi comprado ? Digite sim ou digite não")
+
+                    items.push({ item, quantidade, comprado });
+                    alert("${item} cadastrado com sucesso!")
+                    break;
+                case 2:
+                    if (items.length === 0) {
+                
+                    }
+
+            }
+        
+
+
+
+
+
+
+
+        default;
+        alert("opção invalida!")    
+        } while (opcao !== 0)
+
+
+
+    </script>
 </body>
+
 </html>
